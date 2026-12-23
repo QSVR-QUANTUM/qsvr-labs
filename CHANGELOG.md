@@ -1,5 +1,10 @@
 # Changelog
 
+## V1.2
+- Dedicated Intelligence Hub: 14 glossary terms, six-question quiz, NIST-linked guide and six-item learning checklist.
+- Homepage navigation and milestone updates.
+- Source release; live deployment and interactive browser testing pending.
+
 ## V1.1
 - Original vector tardigrade emblem and shield favicon.
 - Responsive navigation and keyboard skip link.
