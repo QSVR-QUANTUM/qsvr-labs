@@ -1,3 +1,8 @@
+# V1.4 — Quantum Survival
+
+- Free browser arcade game with keyboard and touch controls, shields, local high scores and score sharing.
+- Source released; deployment and gameplay testing pending.
+
 # Changelog
 
 ## V1.3
